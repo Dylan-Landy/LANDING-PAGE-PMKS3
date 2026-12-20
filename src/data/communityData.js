@@ -133,7 +133,7 @@ export const ACTIVITIES_LIST = [
   },
   {
     id: 'community-gathering',
-    title: 'Community Gathering',
+    title: 'Outdoor Worship',
     category: 'Perjumpaan Terbuka',
     accent: '#FFE28A',
     tint: '#FFFDF5',
@@ -174,8 +174,8 @@ export const GALLERY_MOMENTS = [
   {
     id: 'moment-gathering',
     title: 'Kebersamaan di Alam Terbuka',
-    category: 'Community Gathering',
-    image: heroGrassImg,
+    category: 'Outdoor Worship',
+    image: gatheringImg,
     alt: 'Ilustrasi mahasiswa berkumpul santai di taman hijau',
     tileClass: 'gallery__tile--wide-top',
   },

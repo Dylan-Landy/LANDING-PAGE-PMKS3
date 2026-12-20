@@ -1,5 +1,6 @@
 import { ArrowUpRight, Instagram } from 'lucide-react'
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL, NAV_LINKS } from '../data/communityData'
+import logoPmk from '../assets/LOGO_PMK.png'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -9,8 +10,9 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <a href="#top" className="footer__wordmark">
-              PMK SALATIGA
+            <a href="#top" className="footer__identity" aria-label="PMK Salatiga, kembali ke beranda">
+              <img src={logoPmk} alt="" className="footer__mark" />
+              <span className="footer__wordmark">PMK SALATIGA</span>
             </a>
             <p className="footer__tagline">
               Persekutuan Mahasiswa Kristen Salatiga — Berjalan dalam iman, bertumbuh dalam kasih, dan
@@ -51,15 +53,15 @@ export default function Footer() {
                   <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
               </li>
-              <li className="footer__link" style={{ cursor: 'default' }}>
-                Kontak resmi &amp; pembaruan kegiatan tersedia melalui DM Instagram {INSTAGRAM_HANDLE}.
-              </li>
             </ul>
+            <p className="footer__note">
+              Kontak resmi dan pembaruan kegiatan tersedia melalui DM Instagram {INSTAGRAM_HANDLE}.
+            </p>
           </div>
         </div>
 
         <div className="footer__bottom">
-          <span>&copy; {currentYear} PMK Salatiga. All rights reserved.</span>
+          <span>&copy; {currentYear} PMK Salatiga. Hak cipta dilindungi.</span>
           <span>Salatiga, Jawa Tengah</span>
         </div>
       </div>

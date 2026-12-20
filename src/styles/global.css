@@ -1493,6 +1493,21 @@ ol {
   max-width: 38ch;
 }
 
+.footer__identity {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 0.75rem;
+}
+
+.footer__mark {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex: 0 0 auto;
+  border-radius: 40px;
+}
+
 .footer__wordmark {
   display: inline-flex;
   align-items: center;
@@ -1543,6 +1558,13 @@ ol {
 
 .footer__link:hover {
   color: var(--color-fresh-green);
+}
+
+.footer__note {
+  max-width: 34ch;
+  margin-top: 0.9rem;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.88rem;
 }
 
 .footer__bottom {
